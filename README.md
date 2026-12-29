@@ -8,26 +8,26 @@ Every week there's a new headline about AI replacing workers. I wanted to see wh
 
 ## Bottom line
 
-Two years ago, companies almost never said "AI" when they announced tech layoffs. Now **about 1 in 3 tech layoffs are linked to AI**. Most of these come from big, well-known companies cutting a slice of their staff, not small companies going out of business.
+AI has quickly become one of the most common reasons given for tech layoffs. **About 1 in 3 tech layoffs in 2026 were linked to AI, up from almost none in 2024.** So far, it's mostly large companies trimming staff, not companies going under.
 
-*"Linked to AI" means the company or news reports named AI as a reason. That doesn't prove AI actually replaced those jobs. Some companies may use AI as an explanation for cuts they were making anyway.*
+## Three things to know
 
-## Key findings
+**1. AI is now a mainstream reason for cutting jobs.**
+Fewer than 1 in 100 tech layoffs were linked to AI in 2024. By 2026, it was about 1 in 3. At the peak, from April to June 2026, it was half (67 of 135 layoffs).
 
-**1. AI went from almost never mentioned to a common reason for layoffs.**
-In 2024, fewer than 1 in 100 tech layoffs were linked to AI. In 2025, it was about 1 in 6. In 2026, it's about 1 in 3. At the peak, from April to June 2026, it was half: 67 of 135 layoffs.
+**2. It's big companies trimming, not small ones collapsing.**
+AI-linked layoffs let go of about 1,000 people on average, nearly 3 times more than other layoffs. But they cut only about 1 in 6 of a company's employees, compared with more than 1 in 3 for other layoffs. The same giants cut again and again: Amazon has had 26 rounds of layoffs, about one every two months, and Amazon, Google, Salesforce, Meta, and Oracle all appear on the AI list.
 
-**2. AI-linked layoffs are bigger, but they cut a smaller slice of the company.**
-When a company linked a layoff to AI, it let go of about 1,000 people on average, compared with about 380 for other layoffs. But those 1,000 people were usually about 1 in 6 of the company's employees, while other layoffs cut more than 1 in 3. In other words: big companies trimming, not small companies shutting down.
+**3. Layoffs are rising again.**
+Tech layoffs peaked in 2023 (about 265,000 people) and then fell sharply. But 2026 has already had more layoffs than all of 2025, with data only through early November.
 
-**3. Layoffs are picking up again in 2026.**
-Tech layoffs hit their peak in 2023, with about 1,400 layoffs affecting 265,000 people. They dropped sharply after that. But 2026 has already had more layoffs than all of 2025, even though the data only runs through early November.
+## What this means
 
-**4. The biggest companies lay people off again and again.**
-About 900 companies (roughly 3 in 10) had more than one round of layoffs. Amazon had 26 rounds, about one every two months. Many of the same giants, like Amazon, Google, Salesforce, Meta, and Oracle, are also the ones linking layoffs to AI.
+- **Expect AI to keep showing up as a reason for job cuts,** especially at tech and media companies. They use AI the most (42% of them, per the U.S. Census) and link the most layoffs to it (about 1 in 5).
+- **For employees, the bigger risk is repeated trimming at large companies,** not those companies disappearing.
+- **The key thing to watch in 2027:** AI-linked layoffs dropped from half of all layoffs in April–June 2026 to about 1 in 6 in July–September. Whether that's a pause or the start of a slowdown isn't clear yet.
 
-**5. Industries that use AI more also link more layoffs to it (an early sign, not proof).**
-Tech and media companies use AI the most: 42% of them, according to the U.S. Census. They also linked the most layoffs to AI, about 1 in 5. This is based on only 10 industries, so it's a pattern worth watching rather than a firm conclusion.
+*"Linked to AI" means the company or news reports named AI as a reason. That doesn't prove AI actually replaced those jobs.*
 
 ## Data
 
