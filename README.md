@@ -85,4 +85,4 @@ ai_share_of_layoffs.png            final chart
 
 ---
 
-**Fiyin Omidiji**
+**Fiyin Omidiji** · [LinkedIn](https://www.linkedin.com/in/fiyin-omidiji/)
